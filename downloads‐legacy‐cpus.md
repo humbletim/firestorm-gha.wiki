@@ -1,0 +1,1 @@
+https://www.firestormviewer.org/early-access-beta-downloads-legacy-cpus
